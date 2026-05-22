@@ -1,0 +1,165 @@
+.tagline {
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+/* Mission */
+.mission { padding: var(--section-padding);
+ }
+
+
+.missionGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.missionImg img {
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+}
+
+.missionText p {
+  color: var(--mid-gray);
+  line-height: 1.8;
+}
+
+.missionStats {
+  display: flex;
+  gap: 32px;
+  margin-top: 32px;
+}
+
+.missionStat {
+  text-align: center;
+}
+
+.missionStat strong {
+  display: block;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.missionStat span {
+  font-size: 0.8rem;
+  color: var(--mid-gray);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Values */
+.values {
+  padding: var(--section-padding);
+  background: var(--off-white);
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.valueCard {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.valueCard:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.valueIcon {
+  font-size: 2.4rem;
+  margin-bottom: 16px;
+}
+
+.valueCard h3 {
+  font-size: 1rem;
+  color: var(--secondary);
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.valueCard p {
+  font-size: 0.875rem;
+  color: var(--mid-gray);
+  line-height: 1.7;
+}
+
+/* Team */
+.team { padding: var(--section-padding); }
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+  margin-top: 8px;
+}
+
+.teamCard {
+  text-align: center;
+  padding: 28px 20px;
+  border-radius: 12px;
+  background: var(--white);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.teamCard:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.teamImg {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 16px;
+  border: 3px solid var(--primary);
+}
+
+.teamImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.teamCard h4 {
+  font-size: 0.95rem;
+  color: var(--secondary);
+  margin-bottom: 4px;
+}
+
+.teamCard p {
+  font-size: 0.8rem;
+  color: var(--primary);
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .missionGrid  { grid-template-columns: 1fr; gap: 36px; }
+  .valuesGrid   { grid-template-columns: repeat(2, 1fr); }
+  .teamGrid     { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 520px) {
+  .valuesGrid { grid-template-columns: 1fr; }
+  .teamGrid   { grid-template-columns: repeat(2, 1fr); }
+}
